@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Atelier — Creative Director &amp; Design Engineer Portfolio</title>
+    <meta
+      name="description"
+      content="An editorial 3D creative developer and designer portfolio template crafted with React, TypeScript, Three.js, and Framer Motion. Zero environment variables, Vercel-ready."
+    />
+    <meta property="og:title" content="Atelier — Editorial 3D Portfolio" />
+    <meta
+      property="og:description"
+      content="Interactive 3D motion, Swiss editorial typography, and multi-page case studies. Ready for one-click Vercel deployment."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0C0C0E" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230C0C0E'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23E04F26' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2' fill='%23F2EFE9'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('atelier-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

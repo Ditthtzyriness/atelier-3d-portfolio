@@ -1,0 +1,82 @@
+/* ==========================================================================
+   Atelier Design System Tokens
+   Architectural Obsidian (dark) & Studio Paper (light)
+   ========================================================================== */
+
+:root {
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Typographic Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.1rem + 0.5vw, 1.625rem);
+  --text-2xl: clamp(1.75rem, 1.4rem + 1.2vw, 2.5rem);
+  --text-3xl: clamp(2.25rem, 1.6rem + 2.4vw, 3.75rem);
+  --text-display: clamp(3rem, 2rem + 4.4vw, 6.25rem);
+
+  /* Layout & Spacing */
+  --container-max: 1380px;
+  --container-narrow: 860px;
+  --gutter: clamp(1.25rem, 3.2vw, 3.25rem);
+  --header-height: 76px;
+  --section-space: clamp(5rem, 10vw, 9.5rem);
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snappy: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 180ms;
+  --duration-base: 380ms;
+  --duration-slow: 720ms;
+
+  /* Shared Signature Accent — Warm Editorial Vermilion */
+  --accent: #E04F26;
+  --accent-hover: #F05E34;
+  --accent-soft: rgba(224, 79, 38, 0.14);
+}
+
+/* Dark Theme — Architectural Obsidian */
+[data-theme='dark'] {
+  --bg: #0C0C0E;
+  --bg-elevated: #141418;
+  --bg-subtle: #1A1A1F;
+  --bg-glass: rgba(12, 12, 14, 0.9);
+  --fg: #F2EFE9;
+  --fg-secondary: #B7B2A9;
+  --fg-muted: #7F7A72;
+  --border: rgba(242, 239, 233, 0.12);
+  --border-strong: rgba(242, 239, 233, 0.24);
+  --grain-opacity: 0.032;
+  --shadow-card: 0 24px 60px rgba(0, 0, 0, 0.42);
+  --btn-primary-bg: #F2EFE9;
+  --btn-primary-fg: #0C0C0E;
+  --btn-primary-hover: #FFFFFF;
+}
+
+/* Light Theme — Studio Paper */
+[data-theme='light'] {
+  --bg: #F5F2EC;
+  --bg-elevated: #ECE8DF;
+  --bg-subtle: #E3DED3;
+  --bg-glass: rgba(245, 242, 236, 0.92);
+  --fg: #141413;
+  --fg-secondary: #4B4741;
+  --fg-muted: #787269;
+  --border: rgba(20, 20, 19, 0.12);
+  --border-strong: rgba(20, 20, 19, 0.24);
+  --grain-opacity: 0.024;
+  --shadow-card: 0 20px 50px rgba(20, 20, 19, 0.09);
+  --btn-primary-bg: #141413;
+  --btn-primary-fg: #F5F2EC;
+  --btn-primary-hover: #292926;
+}
